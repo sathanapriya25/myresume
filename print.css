@@ -1,0 +1,69 @@
+
+/* =========================================
+   RESUMECRAFT - A4 PRINT STYLES
+   ========================================= */
+
+@page {
+    size: A4;
+    margin: 0;
+}
+
+@media print {
+    html,
+    body {
+        width: 210mm;
+        min-height: 297mm;
+        margin: 0 !important;
+        padding: 0 !important;
+        background: white !important;
+        overflow: visible !important;
+    }
+
+    body {
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+    }
+
+    .topbar,
+    .page-heading,
+    .editor-panel,
+    .preview-toolbar,
+    .ats-card,
+    .footer,
+    .ambient {
+        display: none !important;
+    }
+
+    .workspace,
+    .app-container,
+    .preview-panel,
+    .preview-stage {
+        display: block !important;
+        width: 100% !important;
+        max-width: none !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        border: 0 !important;
+        box-shadow: none !important;
+        background: white !important;
+        overflow: visible !important;
+    }
+
+    .resume-paper {
+        width: 210mm !important;
+        max-width: none !important;
+        min-height: 297mm !important;
+        margin: 0 !important;
+        padding: 15mm 17mm !important;
+        box-shadow: none !important;
+        border: none !important;
+        overflow: visible !important;
+        page-break-after: auto;
+    }
+
+    .resume-section,
+    .resume-entry {
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
+}

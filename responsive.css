@@ -1,0 +1,164 @@
+
+/* =========================================
+   RESUMECRAFT - RESPONSIVE DESIGN
+   ========================================= */
+
+@media (max-width: 1200px) {
+    .workspace {
+        width: 96%;
+    }
+
+    .app-container {
+        grid-template-columns: minmax(310px, 0.9fr) minmax(390px, 1.1fr);
+        gap: 16px;
+    }
+
+    .preview-panel {
+        padding: 16px;
+    }
+
+    .resume-paper {
+        padding: 35px 30px;
+    }
+}
+
+@media (max-width: 950px) {
+    .app-container {
+        grid-template-columns: 1fr;
+        max-width: 760px;
+        margin: auto;
+    }
+
+    .preview-panel {
+        grid-row: 1;
+    }
+
+    .editor-panel {
+        grid-row: 2;
+    }
+
+    .preview-stage {
+        min-height: auto;
+    }
+
+    .resume-paper {
+        max-width: 680px;
+    }
+
+    .topbar-center {
+        display: none;
+    }
+}
+
+@media (max-width: 650px) {
+    .topbar {
+        position: relative;
+        flex-wrap: wrap;
+        padding: 13px 4%;
+    }
+
+    .brand {
+        font-size: 17px;
+    }
+
+    .topbar-actions {
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .topbar-actions .btn {
+        padding: 10px 5px;
+        font-size: 10px;
+    }
+
+    .page-heading {
+        padding: 27px 0 22px;
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .page-heading h1 {
+        font-size: 29px;
+    }
+
+    .workspace-badge {
+        font-size: 8px;
+    }
+
+    .editor-content {
+        padding: 5px 16px 18px;
+    }
+
+    .panel-heading {
+        padding: 18px 16px;
+    }
+
+    .preview-panel {
+        padding: 14px;
+    }
+
+    .preview-toolbar {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .preview-stage {
+        padding: 10px;
+    }
+
+    .resume-paper {
+        min-height: 900px;
+        padding: 27px 20px;
+    }
+
+    .resume-header h1 {
+        font-size: 23px;
+    }
+
+    .ats-card {
+        padding: 17px;
+    }
+
+    .footer {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+@media (max-width: 430px) {
+    .form-grid {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .form-group.full-width {
+        grid-column: auto;
+    }
+
+    .editor-footer {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    #saveStatus {
+        text-align: left;
+    }
+
+    .ats-score-row {
+        gap: 14px;
+    }
+
+    .preview-controls {
+        width: 100%;
+    }
+
+    .preview-controls select {
+        flex: 1;
+        max-width: none;
+    }
+
+    .workspace {
+        width: 94%;
+    }
+}
